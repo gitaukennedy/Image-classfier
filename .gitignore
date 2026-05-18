@@ -1,0 +1,41 @@
+# Virtual Environment
+venv/
+tfenv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Machine Learning Models
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+
+# Project specific
+*.log
+.streamlit/
+.cache/
+dist/
+build/
+*.egg-info/
